@@ -7,7 +7,7 @@ requires-python = ">=3.13"
 dependencies = [
     "django>=5.2,<6",
     "lxml>=5.4",
-    "docxtpl>=0.18",
+    "docform>=1.1.0",
     "django-extensions>=3.2",
     "django-ninja>=1.3",
     "requests>=2.32",
